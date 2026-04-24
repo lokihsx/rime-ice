@@ -40,7 +40,8 @@ switcher:
   # 部分前端（如鼠须管），仅在当前会话中记住，每个App或一个App的不同输入框都会单独管理；
   # 部分前端（如小狼毫），仅实现了中英全局状态，其他开关仍然是单独管理。
   save_options:
-    - ascii_punct
+    # - ascii_punct
+    - ascii_mode
     - traditionalization
     - emoji
     - full_shape
