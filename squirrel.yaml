@@ -443,3 +443,6 @@ preset_color_schemes:
     border_width: 2
     border_height: 2
     border_color: 0x0093FF
+
+# 每个应用独立输入法状态
+shared_input_state: false 
